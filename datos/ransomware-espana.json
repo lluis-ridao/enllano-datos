@@ -4,7 +4,7 @@
  "fuente": "Ransomware.live",
  "url_fuente": "https://www.ransomware.live",
  "licencia": "Recuentos de enllano a partir de Ransomware.live (uso no comercial, con atribución)",
- "generado": "2026-11-29T13:22:10+00:00",
+ "generado": "2026-11-30T15:24:37+00:00",
  "nota": "Son afirmaciones publicadas por bandas criminales en sus webs de filtraciones, no ataques confirmados.",
  "datos": {
   "meses": [
@@ -324,11 +324,11 @@
    },
    {
     "mes": "2026-11",
-    "total": 17,
+    "total": 19,
     "sectores": {
+     "Industria": 4,
+     "Tecnología": 3,
      "Hospitality": 3,
-     "Industria": 3,
-     "Tecnología": 2,
      "Servicios financieros": 2,
      "Sin clasificar": 2,
      "Sanidad": 2,
@@ -339,9 +339,9 @@
    }
   ],
   "sectores_total": {
-   "Industria": 67,
+   "Industria": 68,
    "Professional Services": 64,
-   "Tecnología": 47,
+   "Tecnología": 48,
    "Agricultura y alimentación": 31,
    "Hospitality": 31,
    "Retail & E-Commerce": 29,
@@ -354,6 +354,6 @@
    "Energy & Utilities": 10,
    "Educación": 9
   },
-  "total": 378
+  "total": 380
  }
 }
