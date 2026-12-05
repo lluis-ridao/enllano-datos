@@ -4,12 +4,12 @@
  "fuente": "Red Eléctrica (REData)",
  "url_fuente": "https://www.ree.es/es/datos/apidatos",
  "licencia": "Datos abiertos de Red Eléctrica, reutilización citando la fuente",
- "generado": "2026-12-01T22:36:56+00:00",
+ "generado": "2026-12-05T13:19:11+00:00",
  "nota": "",
  "datos": {
   "ultimo_dia": {
-   "fecha": "2026-11-26",
-   "gwh": 747.1
+   "fecha": "2026-12-04",
+   "gwh": 777.2
   },
   "meses": [
    {
@@ -69,116 +69,137 @@
    },
    {
     "mes": "2026-11",
-    "gwh": 17966.5,
-    "dias": 26
+    "gwh": 20942.2,
+    "dias": 30
+   },
+   {
+    "mes": "2026-12",
+    "gwh": 3181.0,
+    "dias": 4
    }
   ],
   "renovable_30d": {
-   "media_pct": 55.4,
+   "media_pct": 51.9,
    "dias": [
     {
-     "fecha": "2026-11-01",
-     "renovable_pct": 52.8
-    },
-    {
-     "fecha": "2026-11-02",
-     "renovable_pct": 57.2
-    },
-    {
-     "fecha": "2026-11-03",
-     "renovable_pct": 55.2
-    },
-    {
-     "fecha": "2026-11-04",
-     "renovable_pct": 41.4
-    },
-    {
      "fecha": "2026-11-05",
-     "renovable_pct": 33.7
-    },
-    {
-     "fecha": "2026-11-06",
      "renovable_pct": 34.0
     },
     {
+     "fecha": "2026-11-06",
+     "renovable_pct": 34.2
+    },
+    {
      "fecha": "2026-11-07",
-     "renovable_pct": 37.2
+     "renovable_pct": 37.5
     },
     {
      "fecha": "2026-11-08",
-     "renovable_pct": 50.2
+     "renovable_pct": 50.4
     },
     {
      "fecha": "2026-11-09",
-     "renovable_pct": 57.6
+     "renovable_pct": 57.7
     },
     {
      "fecha": "2026-11-10",
-     "renovable_pct": 57.1
+     "renovable_pct": 57.3
     },
     {
      "fecha": "2026-11-11",
-     "renovable_pct": 46.7
+     "renovable_pct": 46.8
     },
     {
      "fecha": "2026-11-12",
-     "renovable_pct": 61.6
+     "renovable_pct": 61.8
     },
     {
      "fecha": "2026-11-13",
-     "renovable_pct": 55.5
+     "renovable_pct": 55.7
     },
     {
      "fecha": "2026-11-14",
-     "renovable_pct": 59.2
+     "renovable_pct": 59.3
     },
     {
      "fecha": "2026-11-15",
-     "renovable_pct": 62.3
+     "renovable_pct": 62.4
     },
     {
      "fecha": "2026-11-16",
-     "renovable_pct": 62.5
+     "renovable_pct": 62.7
     },
     {
      "fecha": "2026-11-17",
-     "renovable_pct": 67.4
+     "renovable_pct": 67.6
     },
     {
      "fecha": "2026-11-18",
-     "renovable_pct": 68.1
+     "renovable_pct": 68.2
     },
     {
      "fecha": "2026-11-19",
-     "renovable_pct": 68.9
+     "renovable_pct": 68.7
     },
     {
      "fecha": "2026-11-20",
-     "renovable_pct": 55.7
+     "renovable_pct": 55.3
     },
     {
      "fecha": "2026-11-21",
-     "renovable_pct": 59.7
+     "renovable_pct": 59.3
     },
     {
      "fecha": "2026-11-22",
-     "renovable_pct": 63.4
+     "renovable_pct": 62.9
     },
     {
      "fecha": "2026-11-23",
-     "renovable_pct": 51.8
+     "renovable_pct": 51.5
     },
     {
      "fecha": "2026-11-24",
-     "renovable_pct": 55.7
+     "renovable_pct": 56.1
     },
     {
      "fecha": "2026-11-25",
-     "renovable_pct": 66.3
+     "renovable_pct": 66.5
     },
     {
      "fecha": "2026-11-26",
-     "renovable_pct": 59.9
+     "renovable_pct": 58.0
+    },
+    {
+     "fecha": "2026-11-27",
+     "renovable_pct": 48.8
+    },
+    {
+     "fecha": "2026-11-28",
+     "renovable_pct": 46.1
+    },
+    {
+     "fecha": "2026-11-29",
+     "renovable_pct": 42.9
+    },
+    {
+     "fecha": "2026-11-30",
+     "renovable_pct": 38.9
+    },
+    {
+     "fecha": "2026-12-01",
+     "renovable_pct": 37.7
+    },
+    {
+     "fecha": "2026-12-02",
+     "renovable_pct": 38.6
+    },
+    {
+     "fecha": "2026-12-03",
+     "renovable_pct": 34.9
+    },
+    {
+     "fecha": "2026-12-04",
+     "renovable_pct": 35.0
     }
    ]
   },
@@ -1525,107 +1546,139 @@
    },
    {
     "fecha": "2026-11-01",
-    "mwh": 566434
+    "mwh": 569732
    },
    {
     "fecha": "2026-11-02",
-    "mwh": 637409
+    "mwh": 641452
    },
    {
     "fecha": "2026-11-03",
-    "mwh": 706861
+    "mwh": 711630
    },
    {
     "fecha": "2026-11-04",
-    "mwh": 720815
+    "mwh": 724794
    },
    {
     "fecha": "2026-11-05",
-    "mwh": 725251
+    "mwh": 728833
    },
    {
     "fecha": "2026-11-06",
-    "mwh": 719672
+    "mwh": 722697
    },
    {
     "fecha": "2026-11-07",
-    "mwh": 634667
+    "mwh": 637487
    },
    {
     "fecha": "2026-11-08",
-    "mwh": 608135
+    "mwh": 610695
    },
    {
     "fecha": "2026-11-09",
-    "mwh": 709821
-   },
-   {
-    "fecha": "2026-11-10",
-    "mwh": 717550
-   },
-   {
-    "fecha": "2026-11-11",
-    "mwh": 697572
-   },
-   {
-    "fecha": "2026-11-12",
     "mwh": 713334
    },
    {
+    "fecha": "2026-11-10",
+    "mwh": 721741
+   },
+   {
+    "fecha": "2026-11-11",
+    "mwh": 700752
+   },
+   {
+    "fecha": "2026-11-12",
+    "mwh": 718142
+   },
+   {
     "fecha": "2026-11-13",
-    "mwh": 709511
+    "mwh": 713963
    },
    {
     "fecha": "2026-11-14",
-    "mwh": 631900
+    "mwh": 636456
    },
    {
     "fecha": "2026-11-15",
-    "mwh": 602965
+    "mwh": 607419
    },
    {
     "fecha": "2026-11-16",
-    "mwh": 706858
+    "mwh": 711009
    },
    {
     "fecha": "2026-11-17",
-    "mwh": 734202
+    "mwh": 738768
    },
    {
     "fecha": "2026-11-18",
-    "mwh": 734019
+    "mwh": 739278
    },
    {
     "fecha": "2026-11-19",
-    "mwh": 708943
+    "mwh": 710941
    },
    {
     "fecha": "2026-11-20",
-    "mwh": 725000
+    "mwh": 730850
    },
    {
     "fecha": "2026-11-21",
-    "mwh": 652772
+    "mwh": 657475
    },
    {
     "fecha": "2026-11-22",
-    "mwh": 598090
+    "mwh": 603904
    },
    {
     "fecha": "2026-11-23",
-    "mwh": 720527
+    "mwh": 725269
    },
    {
     "fecha": "2026-11-24",
-    "mwh": 765619
+    "mwh": 760015
    },
    {
     "fecha": "2026-11-25",
-    "mwh": 771534
+    "mwh": 767794
    },
    {
     "fecha": "2026-11-26",
-    "mwh": 747082
+    "mwh": 766667
+   },
+   {
+    "fecha": "2026-11-27",
+    "mwh": 761519
+   },
+   {
+    "fecha": "2026-11-28",
+    "mwh": 689066
+   },
+   {
+    "fecha": "2026-11-29",
+    "mwh": 648940
+   },
+   {
+    "fecha": "2026-11-30",
+    "mwh": 771543
+   },
+   {
+    "fecha": "2026-12-01",
+    "mwh": 794759
+   },
+   {
+    "fecha": "2026-12-02",
+    "mwh": 806893
+   },
+   {
+    "fecha": "2026-12-03",
+    "mwh": 802091
+   },
+   {
+    "fecha": "2026-12-04",
+    "mwh": 777211
    }
   ]
  }
