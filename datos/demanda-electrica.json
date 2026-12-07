@@ -4,7 +4,7 @@
  "fuente": "Red Eléctrica (REData)",
  "url_fuente": "https://www.ree.es/es/datos/apidatos",
  "licencia": "Datos abiertos de Red Eléctrica, reutilización citando la fuente",
- "generado": "2026-12-06T13:28:19+00:00",
+ "generado": "2026-12-07T15:17:49+00:00",
  "nota": "",
  "datos": {
   "ultimo_dia": {
@@ -79,12 +79,8 @@
    }
   ],
   "renovable_30d": {
-   "media_pct": 52.5,
+   "media_pct": 53.2,
    "dias": [
-    {
-     "fecha": "2026-11-06",
-     "renovable_pct": 34.2
-    },
     {
      "fecha": "2026-11-07",
      "renovable_pct": 37.5
