@@ -4,7 +4,7 @@
  "fuente": "GitHub API y estadísticas públicas de Flathub",
  "url_fuente": "https://flathub.org/statistics",
  "licencia": "CC BY 4.0 (recopilación de enllano)",
- "generado": "2026-12-12T19:38:40+00:00",
+ "generado": "2026-12-13T19:04:37+00:00",
  "nota": "Flathub cuenta descargas en Linux (instalaciones y algunas actualizaciones), no usuarios activos.",
  "datos": {
   "apps": [
@@ -15,9 +15,9 @@
     "web": "https://www.mozilla.org/es-ES/firefox/",
     "github": "",
     "flathub": "org.mozilla.firefox",
-    "descargas_total": 12804923,
-    "descargas_mes": 205315,
-    "descargas_espana": 135446
+    "descargas_total": 12812745,
+    "descargas_mes": 205475,
+    "descargas_espana": 135586
    },
    {
     "nombre": "VLC",
@@ -26,12 +26,12 @@
     "web": "https://www.videolan.org/vlc/index.es.html",
     "github": "videolan/vlc",
     "flathub": "org.videolan.VLC",
-    "estrellas": 20797,
-    "ultimo_cambio": "2026-12-12",
+    "estrellas": 20808,
+    "ultimo_cambio": "2026-12-13",
     "licencia": "GPL-2.0",
-    "descargas_total": 6356193,
-    "descargas_mes": 96049,
-    "descargas_espana": 75068
+    "descargas_total": 6359804,
+    "descargas_mes": 96241,
+    "descargas_espana": 75157
    },
    {
     "nombre": "OBS Studio",
@@ -40,12 +40,12 @@
     "web": "https://obsproject.com/es",
     "github": "obsproject/obs-studio",
     "flathub": "com.obsproject.Studio",
-    "estrellas": 80842,
-    "ultimo_cambio": "2026-12-12",
+    "estrellas": 80894,
+    "ultimo_cambio": "2026-12-13",
     "licencia": "GPL-2.0",
-    "descargas_total": 4080323,
-    "descargas_mes": 86799,
-    "descargas_espana": 51276
+    "descargas_total": 4083317,
+    "descargas_mes": 86932,
+    "descargas_espana": 51347
    },
    {
     "nombre": "GIMP",
@@ -54,12 +54,12 @@
     "web": "https://www.gimp.org",
     "github": "GNOME/gimp",
     "flathub": "org.gimp.GIMP",
-    "estrellas": 6660,
-    "ultimo_cambio": "2026-12-12",
+    "estrellas": 6662,
+    "ultimo_cambio": "2026-12-13",
     "licencia": "NOASSERTION",
-    "descargas_total": 3995560,
-    "descargas_mes": 52943,
-    "descargas_espana": 51216
+    "descargas_total": 3997566,
+    "descargas_mes": 53072,
+    "descargas_espana": 51284
    },
    {
     "nombre": "LibreOffice",
@@ -68,12 +68,12 @@
     "web": "https://es.libreoffice.org",
     "github": "LibreOffice/core",
     "flathub": "org.libreoffice.LibreOffice",
-    "estrellas": 4777,
-    "ultimo_cambio": "2026-12-12",
+    "estrellas": 4781,
+    "ultimo_cambio": "2026-12-13",
     "licencia": "GPL-3.0",
-    "descargas_total": 2966372,
-    "descargas_mes": 58598,
-    "descargas_espana": 37465
+    "descargas_total": 2968183,
+    "descargas_mes": 57871,
+    "descargas_espana": 37509
    },
    {
     "nombre": "Bitwarden",
@@ -82,12 +82,12 @@
     "web": "https://bitwarden.com",
     "github": "bitwarden/clients",
     "flathub": "com.bitwarden.desktop",
-    "estrellas": 14434,
+    "estrellas": 14439,
     "ultimo_cambio": "2026-12-12",
     "licencia": "NOASSERTION",
-    "descargas_total": 2338124,
-    "descargas_mes": 40754,
-    "descargas_espana": 24924
+    "descargas_total": 2339650,
+    "descargas_mes": 40876,
+    "descargas_espana": 24958
    },
    {
     "nombre": "Kdenlive",
@@ -96,12 +96,12 @@
     "web": "https://kdenlive.org/es/",
     "github": "KDE/kdenlive",
     "flathub": "org.kde.kdenlive",
-    "estrellas": 6297,
-    "ultimo_cambio": "2026-12-12",
+    "estrellas": 6304,
+    "ultimo_cambio": "2026-12-13",
     "licencia": "GPL-3.0",
-    "descargas_total": 1913953,
-    "descargas_mes": 35369,
-    "descargas_espana": 27970
+    "descargas_total": 1915252,
+    "descargas_mes": 35574,
+    "descargas_espana": 28012
    },
    {
     "nombre": "Krita",
@@ -110,12 +110,12 @@
     "web": "https://krita.org/es/",
     "github": "KDE/krita",
     "flathub": "org.kde.krita",
-    "estrellas": 10945,
-    "ultimo_cambio": "2026-12-12",
+    "estrellas": 10948,
+    "ultimo_cambio": "2026-12-13",
     "licencia": "GPL-3.0",
-    "descargas_total": 1839631,
-    "descargas_mes": 30006,
-    "descargas_espana": 24474
+    "descargas_total": 1840705,
+    "descargas_mes": 30027,
+    "descargas_espana": 24524
    },
    {
     "nombre": "Signal",
@@ -124,12 +124,12 @@
     "web": "https://signal.org/es/",
     "github": "signalapp/Signal-Desktop",
     "flathub": "org.signal.Signal",
-    "estrellas": 16787,
+    "estrellas": 16791,
     "ultimo_cambio": "2026-12-10",
     "licencia": "AGPL-3.0",
-    "descargas_total": 1802609,
-    "descargas_mes": 24081,
-    "descargas_espana": 9110
+    "descargas_total": 1803425,
+    "descargas_mes": 24014,
+    "descargas_espana": 9127
    },
    {
     "nombre": "Thunderbird",
@@ -138,8 +138,8 @@
     "web": "https://www.thunderbird.net/es-ES/",
     "github": "",
     "flathub": "org.mozilla.Thunderbird",
-    "descargas_total": 1598680,
-    "descargas_mes": 258,
+    "descargas_total": 1598691,
+    "descargas_mes": 263,
     "descargas_espana": 15680
    },
    {
@@ -152,9 +152,9 @@
     "estrellas": 4195,
     "ultimo_cambio": "2022-03-03",
     "licencia": "",
-    "descargas_total": 1525178,
-    "descargas_mes": 19772,
-    "descargas_espana": 19859
+    "descargas_total": 1525906,
+    "descargas_mes": 19781,
+    "descargas_espana": 19888
    },
    {
     "nombre": "Blender",
@@ -163,12 +163,12 @@
     "web": "https://www.blender.org",
     "github": "blender/blender",
     "flathub": "org.blender.Blender",
-    "estrellas": 23405,
+    "estrellas": 23492,
     "ultimo_cambio": "2026-12-12",
     "licencia": "NOASSERTION",
-    "descargas_total": 1395142,
-    "descargas_mes": 24907,
-    "descargas_espana": 16273
+    "descargas_total": 1396035,
+    "descargas_mes": 24897,
+    "descargas_espana": 16292
    },
    {
     "nombre": "Audacity",
@@ -177,12 +177,12 @@
     "web": "https://www.audacityteam.org",
     "github": "audacity/audacity",
     "flathub": "org.audacityteam.Audacity",
-    "estrellas": 19323,
-    "ultimo_cambio": "2026-12-11",
+    "estrellas": 19332,
+    "ultimo_cambio": "2026-12-13",
     "licencia": "NOASSERTION",
-    "descargas_total": 1349820,
-    "descargas_mes": 20226,
-    "descargas_espana": 18857
+    "descargas_total": 1350576,
+    "descargas_mes": 20295,
+    "descargas_espana": 18904
    },
    {
     "nombre": "KeePassXC",
@@ -191,12 +191,12 @@
     "web": "https://keepassxc.org",
     "github": "keepassxreboot/keepassxc",
     "flathub": "org.keepassxc.KeePassXC",
-    "estrellas": 30548,
+    "estrellas": 30567,
     "ultimo_cambio": "2026-12-09",
     "licencia": "NOASSERTION",
-    "descargas_total": 1275650,
-    "descargas_mes": 26088,
-    "descargas_espana": 16548
+    "descargas_total": 1276565,
+    "descargas_mes": 26049,
+    "descargas_espana": 16579
    },
    {
     "nombre": "LocalSend",
@@ -205,12 +205,12 @@
     "web": "https://localsend.org/es",
     "github": "localsend/localsend",
     "flathub": "org.localsend.localsend_app",
-    "estrellas": 103517,
+    "estrellas": 103704,
     "ultimo_cambio": "2026-12-12",
     "licencia": "Apache-2.0",
-    "descargas_total": 1238267,
-    "descargas_mes": 70933,
-    "descargas_espana": 23196
+    "descargas_total": 1240757,
+    "descargas_mes": 70944,
+    "descargas_espana": 23264
    },
    {
     "nombre": "FreeCAD",
@@ -219,12 +219,12 @@
     "web": "https://www.freecad.org",
     "github": "FreeCAD/FreeCAD",
     "flathub": "org.freecad.FreeCAD",
-    "estrellas": 36491,
-    "ultimo_cambio": "2026-12-12",
+    "estrellas": 36524,
+    "ultimo_cambio": "2026-12-13",
     "licencia": "LGPL-2.1",
-    "descargas_total": 1231042,
-    "descargas_mes": 28862,
-    "descargas_espana": 42974
+    "descargas_total": 1232273,
+    "descargas_mes": 28833,
+    "descargas_espana": 43040
    },
    {
     "nombre": "darktable",
@@ -233,12 +233,12 @@
     "web": "https://www.darktable.org",
     "github": "darktable-org/darktable",
     "flathub": "org.darktable.Darktable",
-    "estrellas": 13613,
-    "ultimo_cambio": "2026-12-12",
+    "estrellas": 13616,
+    "ultimo_cambio": "2026-12-13",
     "licencia": "GPL-3.0",
-    "descargas_total": 853001,
-    "descargas_mes": 6956,
-    "descargas_espana": 7757
+    "descargas_total": 853265,
+    "descargas_mes": 6962,
+    "descargas_espana": 7763
    },
    {
     "nombre": "Shotcut",
@@ -247,12 +247,12 @@
     "web": "https://shotcut.org",
     "github": "mltframework/shotcut",
     "flathub": "org.shotcut.Shotcut",
-    "estrellas": 15930,
+    "estrellas": 15937,
     "ultimo_cambio": "2026-12-12",
     "licencia": "GPL-3.0",
-    "descargas_total": 833676,
-    "descargas_mes": 14146,
-    "descargas_espana": 12289
+    "descargas_total": 834185,
+    "descargas_mes": 14162,
+    "descargas_espana": 12300
    },
    {
     "nombre": "Joplin",
@@ -261,12 +261,12 @@
     "web": "https://joplinapp.org",
     "github": "laurent22/joplin",
     "flathub": "net.cozic.joplin_desktop",
-    "estrellas": 57578,
-    "ultimo_cambio": "2026-12-12",
+    "estrellas": 57593,
+    "ultimo_cambio": "2026-12-13",
     "licencia": "NOASSERTION",
-    "descargas_total": 643327,
-    "descargas_mes": 8149,
-    "descargas_espana": 5811
+    "descargas_total": 643583,
+    "descargas_mes": 8120,
+    "descargas_espana": 5813
    },
    {
     "nombre": "Nextcloud",
@@ -275,12 +275,12 @@
     "web": "https://nextcloud.com/es/",
     "github": "nextcloud/server",
     "flathub": "com.nextcloud.desktopclient.nextcloud",
-    "estrellas": 37811,
-    "ultimo_cambio": "2026-12-12",
+    "estrellas": 37830,
+    "ultimo_cambio": "2026-12-13",
     "licencia": "AGPL-3.0",
-    "descargas_total": 513451,
-    "descargas_mes": 8752,
-    "descargas_espana": 5180
+    "descargas_total": 513730,
+    "descargas_mes": 8741,
+    "descargas_espana": 5184
    },
    {
     "nombre": "Element",
@@ -289,12 +289,12 @@
     "web": "https://element.io",
     "github": "element-hq/element-web",
     "flathub": "im.riot.Riot",
-    "estrellas": 13705,
+    "estrellas": 13707,
     "ultimo_cambio": "2026-12-11",
     "licencia": "AGPL-3.0",
-    "descargas_total": 485980,
-    "descargas_mes": 7259,
-    "descargas_espana": 5543
+    "descargas_total": 486183,
+    "descargas_mes": 7139,
+    "descargas_espana": 5546
    },
    {
     "nombre": "Zotero",
@@ -303,12 +303,12 @@
     "web": "https://www.zotero.org",
     "github": "zotero/zotero",
     "flathub": "org.zotero.Zotero",
-    "estrellas": 16183,
-    "ultimo_cambio": "2026-12-12",
+    "estrellas": 16187,
+    "ultimo_cambio": "2026-12-13",
     "licencia": "NOASSERTION",
-    "descargas_total": 344403,
-    "descargas_mes": 6108,
-    "descargas_espana": 3971
+    "descargas_total": 344570,
+    "descargas_mes": 6023,
+    "descargas_espana": 3978
    },
    {
     "nombre": "digiKam",
@@ -320,9 +320,9 @@
     "estrellas": 811,
     "ultimo_cambio": "2019-12-21",
     "licencia": "GPL-2.0",
-    "descargas_total": 276587,
-    "descargas_mes": 5087,
-    "descargas_espana": 5522
+    "descargas_total": 276747,
+    "descargas_mes": 5092,
+    "descargas_espana": 5528
    },
    {
     "nombre": "RawTherapee",
@@ -331,12 +331,12 @@
     "web": "https://rawtherapee.com",
     "github": "RawTherapee/RawTherapee",
     "flathub": "com.rawtherapee.RawTherapee",
-    "estrellas": 4333,
+    "estrellas": 4336,
     "ultimo_cambio": "2026-11-29",
     "licencia": "GPL-3.0",
-    "descargas_total": 178916,
-    "descargas_mes": 2009,
-    "descargas_espana": 1995
+    "descargas_total": 178984,
+    "descargas_mes": 2006,
+    "descargas_espana": 1997
    },
    {
     "nombre": "Jitsi Meet",
@@ -345,7 +345,7 @@
     "web": "https://meet.jit.si",
     "github": "jitsi/jitsi-meet",
     "flathub": "",
-    "estrellas": 30409,
+    "estrellas": 30413,
     "ultimo_cambio": "2026-12-12",
     "licencia": "Apache-2.0"
    },
@@ -356,8 +356,8 @@
     "web": "https://syncthing.net",
     "github": "syncthing/syncthing",
     "flathub": "",
-    "estrellas": 91618,
-    "ultimo_cambio": "2026-12-12",
+    "estrellas": 91668,
+    "ultimo_cambio": "2026-12-13",
     "licencia": "MPL-2.0"
    },
    {
@@ -367,8 +367,8 @@
     "web": "https://ollama.com",
     "github": "ollama/ollama",
     "flathub": "",
-    "estrellas": 189972,
-    "ultimo_cambio": "2026-12-12",
+    "estrellas": 190101,
+    "ultimo_cambio": "2026-12-13",
     "licencia": "MIT"
    },
    {
@@ -378,8 +378,8 @@
     "web": "https://openwebui.com",
     "github": "open-webui/open-webui",
     "flathub": "",
-    "estrellas": 160905,
-    "ultimo_cambio": "2026-12-12",
+    "estrellas": 160971,
+    "ultimo_cambio": "2026-12-13",
     "licencia": "NOASSERTION"
    }
   ]
