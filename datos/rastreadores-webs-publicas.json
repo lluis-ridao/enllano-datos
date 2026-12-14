@@ -4,22 +4,22 @@
  "fuente": "Análisis propio de enllano con Playwright; clasificación con la lista de Disconnect",
  "url_fuente": "https://github.com/disconnectme/disconnect-tracking-protection",
  "licencia": "CC BY 4.0 (datos de enllano)",
- "generado": "2026-12-07T17:46:34+00:00",
+ "generado": "2026-12-14T23:28:36+00:00",
  "nota": "Una visita automática a la portada desde un servidor de GitHub, sin interactuar con el aviso de cookies. Que se cargue un dominio de terceros no prueba por sí solo una infracción: es un indicio para revisar.",
  "datos": {
-  "fecha": "2026-12-07",
-  "analizadas": 30,
-  "con_rastreadores": 21,
-  "pct_con_rastreadores": 70,
+  "fecha": "2026-12-14",
+  "analizadas": 29,
+  "con_rastreadores": 20,
+  "pct_con_rastreadores": 69,
   "empresas": {
-   "Google": 15,
+   "Google": 14,
    "Akamai": 3,
    "Adobe": 3,
    "Meta": 3,
    "InnoCraft": 2,
    "Dynatrace": 2,
    "Twitter": 2,
-   "Cloudflare": 1,
+   "SiteImprove": 1,
    "QuantumMetric": 1,
    "Chartbeat": 1,
    "Conviva": 1,
@@ -66,7 +66,7 @@
      "Dynatrace",
      "Meta"
     ],
-    "cookies_terceros": 1
+    "cookies_terceros": 2
    },
    {
     "nombre": "RTVE",
@@ -182,7 +182,7 @@
     "url": "https://www.valencia.es/",
     "tipo": "Ayuntamiento",
     "ok": true,
-    "terceros": 11,
+    "terceros": 9,
     "rastreadores": [
      {
       "dominio": "google-analytics.com",
@@ -232,34 +232,6 @@
     ],
     "empresas": [
      "Akamai",
-     "Google"
-    ],
-    "cookies_terceros": 0
-   },
-   {
-    "nombre": "Gobierno Vasco",
-    "url": "https://www.euskadi.eus/",
-    "tipo": "Comunidad autónoma",
-    "ok": true,
-    "terceros": 6,
-    "rastreadores": [
-     {
-      "dominio": "doubleclick.net",
-      "empresa": "Google",
-      "categoria": "Publicidad"
-     },
-     {
-      "dominio": "google-analytics.com",
-      "empresa": "Google",
-      "categoria": "Analítica"
-     },
-     {
-      "dominio": "google.com",
-      "empresa": "Google",
-      "categoria": "Analítica"
-     }
-    ],
-    "empresas": [
      "Google"
     ],
     "cookies_terceros": 0
@@ -327,7 +299,7 @@
     "url": "https://ajuntament.barcelona.cat/",
     "tipo": "Ayuntamiento",
     "ok": true,
-    "terceros": 8,
+    "terceros": 9,
     "rastreadores": [
      {
       "dominio": "matomo.cloud",
@@ -391,6 +363,29 @@
     "empresas": [
      "Adobe",
      "Google"
+    ],
+    "cookies_terceros": 0
+   },
+   {
+    "nombre": "INCIBE",
+    "url": "https://www.incibe.es/",
+    "tipo": "Estado",
+    "ok": true,
+    "terceros": 2,
+    "rastreadores": [
+     {
+      "dominio": "siteimproveanalytics.com",
+      "empresa": "SiteImprove",
+      "categoria": "Analítica"
+     },
+     {
+      "dominio": "siteimproveanalytics.io",
+      "empresa": "SiteImprove",
+      "categoria": "Analítica"
+     }
+    ],
+    "empresas": [
+     "SiteImprove"
     ],
     "cookies_terceros": 0
    },
@@ -545,24 +540,6 @@
     "cookies_terceros": 0
    },
    {
-    "nombre": "Ministerio del Interior",
-    "url": "https://www.interior.gob.es/",
-    "tipo": "Estado",
-    "ok": true,
-    "terceros": 10,
-    "rastreadores": [
-     {
-      "dominio": "cloudflareinsights.com",
-      "empresa": "Cloudflare",
-      "categoria": "Analítica"
-     }
-    ],
-    "empresas": [
-     "Cloudflare"
-    ],
-    "cookies_terceros": 0
-   },
-   {
     "nombre": "AEPD",
     "url": "https://www.aepd.es/",
     "tipo": "Estado",
@@ -603,6 +580,12 @@
     "cookies_terceros": 0
    },
    {
+    "nombre": "Gobierno Vasco",
+    "url": "https://www.euskadi.eus/",
+    "tipo": "Comunidad autónoma",
+    "ok": false
+   },
+   {
     "nombre": "Guardia Civil",
     "url": "https://www.guardiacivil.es/",
     "tipo": "Estado",
@@ -613,17 +596,21 @@
     "cookies_terceros": 0
    },
    {
-    "nombre": "INCIBE",
-    "url": "https://www.incibe.es/",
-    "tipo": "Estado",
-    "ok": false
-   },
-   {
     "nombre": "La Moncloa",
     "url": "https://www.lamoncloa.gob.es/",
     "tipo": "Estado",
     "ok": true,
     "terceros": 0,
+    "rastreadores": [],
+    "empresas": [],
+    "cookies_terceros": 0
+   },
+   {
+    "nombre": "Ministerio del Interior",
+    "url": "https://www.interior.gob.es/",
+    "tipo": "Estado",
+    "ok": true,
+    "terceros": 1,
     "rastreadores": [],
     "empresas": [],
     "cookies_terceros": 0
@@ -642,11 +629,7 @@
     "nombre": "SEPE",
     "url": "https://www.sepe.es/",
     "tipo": "Estado",
-    "ok": true,
-    "terceros": 2,
-    "rastreadores": [],
-    "empresas": [],
-    "cookies_terceros": 0
+    "ok": false
    },
    {
     "nombre": "Xunta de Galicia",
