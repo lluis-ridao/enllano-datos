@@ -4,12 +4,12 @@
  "fuente": "Red Eléctrica (REData)",
  "url_fuente": "https://www.ree.es/es/datos/apidatos",
  "licencia": "Datos abiertos de Red Eléctrica, reutilización citando la fuente",
- "generado": "2026-12-16T00:21:41+00:00",
+ "generado": "2026-12-16T15:23:23+00:00",
  "nota": "",
  "datos": {
   "ultimo_dia": {
    "fecha": "2026-12-15",
-   "gwh": 807.1
+   "gwh": 820.9
   },
   "meses": [
    {
@@ -74,7 +74,7 @@
    },
    {
     "mes": "2026-12",
-    "gwh": 11379.0,
+    "gwh": 11392.9,
     "dias": 15
    }
   ],
@@ -1670,7 +1670,7 @@
    },
    {
     "fecha": "2026-12-02",
-    "mwh": 800416
+    "mwh": 800407
    },
    {
     "fecha": "2026-12-03",
@@ -1706,7 +1706,7 @@
    },
    {
     "fecha": "2026-12-11",
-    "mwh": 809831
+    "mwh": 809859
    },
    {
     "fecha": "2026-12-12",
@@ -1722,7 +1722,7 @@
    },
    {
     "fecha": "2026-12-15",
-    "mwh": 807059
+    "mwh": 820899
    }
   ]
  }
