@@ -4,12 +4,12 @@
  "fuente": "Red Eléctrica (REData)",
  "url_fuente": "https://www.ree.es/es/datos/apidatos",
  "licencia": "Datos abiertos de Red Eléctrica, reutilización citando la fuente",
- "generado": "2026-12-17T10:57:36+00:00",
+ "generado": "2026-12-18T10:31:41+00:00",
  "nota": "",
  "datos": {
   "ultimo_dia": {
-   "fecha": "2026-12-16",
-   "gwh": 828.2
+   "fecha": "2026-12-17",
+   "gwh": 832.9
   },
   "meses": [
    {
@@ -74,17 +74,13 @@
    },
    {
     "mes": "2026-12",
-    "gwh": 12169.1,
-    "dias": 16
+    "gwh": 13054.4,
+    "dias": 17
    }
   ],
   "renovable_30d": {
-   "media_pct": 47.8,
+   "media_pct": 46.7,
    "dias": [
-    {
-     "fecha": "2026-11-17",
-     "renovable_pct": 67.6
-    },
     {
      "fecha": "2026-11-18",
      "renovable_pct": 68.2
@@ -199,7 +195,11 @@
     },
     {
      "fecha": "2026-12-16",
-     "renovable_pct": 38.2
+     "renovable_pct": 36.1
+    },
+    {
+     "fecha": "2026-12-17",
+     "renovable_pct": 38.7
     }
    ]
   },
@@ -1666,43 +1666,43 @@
    },
    {
     "fecha": "2026-12-01",
-    "mwh": 787992
+    "mwh": 791778
    },
    {
     "fecha": "2026-12-02",
-    "mwh": 796911
+    "mwh": 800451
    },
    {
     "fecha": "2026-12-03",
-    "mwh": 798365
+    "mwh": 801297
    },
    {
     "fecha": "2026-12-04",
-    "mwh": 787337
+    "mwh": 790527
    },
    {
     "fecha": "2026-12-05",
-    "mwh": 700275
+    "mwh": 704797
    },
    {
     "fecha": "2026-12-06",
-    "mwh": 664542
+    "mwh": 668577
    },
    {
     "fecha": "2026-12-07",
-    "mwh": 696698
+    "mwh": 700885
    },
    {
     "fecha": "2026-12-08",
-    "mwh": 681049
+    "mwh": 686959
    },
    {
     "fecha": "2026-12-09",
-    "mwh": 792257
+    "mwh": 803015
    },
    {
     "fecha": "2026-12-10",
-    "mwh": 805981
+    "mwh": 815574
    },
    {
     "fecha": "2026-12-11",
@@ -1727,6 +1727,10 @@
    {
     "fecha": "2026-12-16",
     "mwh": 828227
+   },
+   {
+    "fecha": "2026-12-17",
+    "mwh": 832929
    }
   ]
  }
