@@ -4,13 +4,13 @@
  "fuente": "Análisis propio de enllano con Playwright; clasificación con la lista de Disconnect",
  "url_fuente": "https://github.com/disconnectme/disconnect-tracking-protection",
  "licencia": "CC BY 4.0 (datos de enllano)",
- "generado": "2026-12-14T23:28:36+00:00",
+ "generado": "2026-12-21T13:36:05+00:00",
  "nota": "Una visita automática a la portada desde un servidor de GitHub, sin interactuar con el aviso de cookies. Que se cargue un dominio de terceros no prueba por sí solo una infracción: es un indicio para revisar.",
  "datos": {
-  "fecha": "2026-12-14",
-  "analizadas": 29,
+  "fecha": "2026-12-21",
+  "analizadas": 30,
   "con_rastreadores": 20,
-  "pct_con_rastreadores": 69,
+  "pct_con_rastreadores": 67,
   "empresas": {
    "Google": 14,
    "Akamai": 3,
@@ -19,7 +19,7 @@
    "InnoCraft": 2,
    "Dynatrace": 2,
    "Twitter": 2,
-   "SiteImprove": 1,
+   "Cloudflare": 1,
    "QuantumMetric": 1,
    "Chartbeat": 1,
    "Conviva": 1,
@@ -28,46 +28,6 @@
    "Kloudend": 1
   },
   "webs": [
-   {
-    "nombre": "Aena",
-    "url": "https://www.aena.es/",
-    "tipo": "Empresa pública",
-    "ok": true,
-    "terceros": 14,
-    "rastreadores": [
-     {
-      "dominio": "akstat.io",
-      "empresa": "Akamai",
-      "categoria": "Analítica"
-     },
-     {
-      "dominio": "go-mpulse.net",
-      "empresa": "Akamai",
-      "categoria": "Analítica"
-     },
-     {
-      "dominio": "dynatrace.com",
-      "empresa": "Dynatrace",
-      "categoria": "Analítica"
-     },
-     {
-      "dominio": "facebook.com",
-      "empresa": "Meta",
-      "categoria": "Redes sociales"
-     },
-     {
-      "dominio": "facebook.net",
-      "empresa": "Meta",
-      "categoria": "Redes sociales"
-     }
-    ],
-    "empresas": [
-     "Akamai",
-     "Dynatrace",
-     "Meta"
-    ],
-    "cookies_terceros": 2
-   },
    {
     "nombre": "RTVE",
     "url": "https://www.rtve.es/",
@@ -107,6 +67,41 @@
      "Conviva"
     ],
     "cookies_terceros": 4
+   },
+   {
+    "nombre": "Aena",
+    "url": "https://www.aena.es/",
+    "tipo": "Empresa pública",
+    "ok": true,
+    "terceros": 12,
+    "rastreadores": [
+     {
+      "dominio": "go-mpulse.net",
+      "empresa": "Akamai",
+      "categoria": "Analítica"
+     },
+     {
+      "dominio": "dynatrace.com",
+      "empresa": "Dynatrace",
+      "categoria": "Analítica"
+     },
+     {
+      "dominio": "facebook.com",
+      "empresa": "Meta",
+      "categoria": "Redes sociales"
+     },
+     {
+      "dominio": "facebook.net",
+      "empresa": "Meta",
+      "categoria": "Redes sociales"
+     }
+    ],
+    "empresas": [
+     "Akamai",
+     "Dynatrace",
+     "Meta"
+    ],
+    "cookies_terceros": 3
    },
    {
     "nombre": "Ayuntamiento de Málaga",
@@ -208,30 +203,29 @@
     "cookies_terceros": 1
    },
    {
-    "nombre": "DGT",
-    "url": "https://www.dgt.es/",
-    "tipo": "Estado",
+    "nombre": "Gobierno Vasco",
+    "url": "https://www.euskadi.eus/",
+    "tipo": "Comunidad autónoma",
     "ok": true,
-    "terceros": 7,
+    "terceros": 6,
     "rastreadores": [
      {
-      "dominio": "akstat.io",
-      "empresa": "Akamai",
-      "categoria": "Analítica"
-     },
-     {
-      "dominio": "go-mpulse.net",
-      "empresa": "Akamai",
-      "categoria": "Analítica"
+      "dominio": "doubleclick.net",
+      "empresa": "Google",
+      "categoria": "Publicidad"
      },
      {
       "dominio": "google-analytics.com",
       "empresa": "Google",
       "categoria": "Analítica"
+     },
+     {
+      "dominio": "google.com",
+      "empresa": "Google",
+      "categoria": "Analítica"
      }
     ],
     "empresas": [
-     "Akamai",
      "Google"
     ],
     "cookies_terceros": 0
@@ -299,7 +293,7 @@
     "url": "https://ajuntament.barcelona.cat/",
     "tipo": "Ayuntamiento",
     "ok": true,
-    "terceros": 9,
+    "terceros": 8,
     "rastreadores": [
      {
       "dominio": "matomo.cloud",
@@ -367,25 +361,26 @@
     "cookies_terceros": 0
    },
    {
-    "nombre": "INCIBE",
-    "url": "https://www.incibe.es/",
+    "nombre": "DGT",
+    "url": "https://www.dgt.es/",
     "tipo": "Estado",
     "ok": true,
-    "terceros": 2,
+    "terceros": 6,
     "rastreadores": [
      {
-      "dominio": "siteimproveanalytics.com",
-      "empresa": "SiteImprove",
+      "dominio": "go-mpulse.net",
+      "empresa": "Akamai",
       "categoria": "Analítica"
      },
      {
-      "dominio": "siteimproveanalytics.io",
-      "empresa": "SiteImprove",
+      "dominio": "google-analytics.com",
+      "empresa": "Google",
       "categoria": "Analítica"
      }
     ],
     "empresas": [
-     "SiteImprove"
+     "Akamai",
+     "Google"
     ],
     "cookies_terceros": 0
    },
@@ -468,24 +463,6 @@
     "cookies_terceros": 0
    },
    {
-    "nombre": "CNMC",
-    "url": "https://www.cnmc.es/",
-    "tipo": "Estado",
-    "ok": true,
-    "terceros": 8,
-    "rastreadores": [
-     {
-      "dominio": "doubleclick.net",
-      "empresa": "Google",
-      "categoria": "Publicidad"
-     }
-    ],
-    "empresas": [
-     "Google"
-    ],
-    "cookies_terceros": 1
-   },
-   {
     "nombre": "Generalitat Valenciana",
     "url": "https://www.gva.es/",
     "tipo": "Comunidad autónoma",
@@ -540,6 +517,24 @@
     "cookies_terceros": 0
    },
    {
+    "nombre": "Ministerio del Interior",
+    "url": "https://www.interior.gob.es/",
+    "tipo": "Estado",
+    "ok": true,
+    "terceros": 10,
+    "rastreadores": [
+     {
+      "dominio": "cloudflareinsights.com",
+      "empresa": "Cloudflare",
+      "categoria": "Analítica"
+     }
+    ],
+    "empresas": [
+     "Cloudflare"
+    ],
+    "cookies_terceros": 1
+   },
+   {
     "nombre": "AEPD",
     "url": "https://www.aepd.es/",
     "tipo": "Estado",
@@ -570,6 +565,16 @@
     "cookies_terceros": 0
    },
    {
+    "nombre": "CNMC",
+    "url": "https://www.cnmc.es/",
+    "tipo": "Estado",
+    "ok": true,
+    "terceros": 2,
+    "rastreadores": [],
+    "empresas": [],
+    "cookies_terceros": 0
+   },
+   {
     "nombre": "Comunidad de Madrid",
     "url": "https://www.comunidad.madrid/",
     "tipo": "Comunidad autónoma",
@@ -578,12 +583,6 @@
     "rastreadores": [],
     "empresas": [],
     "cookies_terceros": 0
-   },
-   {
-    "nombre": "Gobierno Vasco",
-    "url": "https://www.euskadi.eus/",
-    "tipo": "Comunidad autónoma",
-    "ok": false
    },
    {
     "nombre": "Guardia Civil",
@@ -596,21 +595,17 @@
     "cookies_terceros": 0
    },
    {
+    "nombre": "INCIBE",
+    "url": "https://www.incibe.es/",
+    "tipo": "Estado",
+    "ok": false
+   },
+   {
     "nombre": "La Moncloa",
     "url": "https://www.lamoncloa.gob.es/",
     "tipo": "Estado",
     "ok": true,
     "terceros": 0,
-    "rastreadores": [],
-    "empresas": [],
-    "cookies_terceros": 0
-   },
-   {
-    "nombre": "Ministerio del Interior",
-    "url": "https://www.interior.gob.es/",
-    "tipo": "Estado",
-    "ok": true,
-    "terceros": 1,
     "rastreadores": [],
     "empresas": [],
     "cookies_terceros": 0
@@ -629,7 +624,11 @@
     "nombre": "SEPE",
     "url": "https://www.sepe.es/",
     "tipo": "Estado",
-    "ok": false
+    "ok": true,
+    "terceros": 2,
+    "rastreadores": [],
+    "empresas": [],
+    "cookies_terceros": 0
    },
    {
     "nombre": "Xunta de Galicia",
