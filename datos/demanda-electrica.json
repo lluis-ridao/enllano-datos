@@ -4,12 +4,12 @@
  "fuente": "Red Eléctrica (REData)",
  "url_fuente": "https://www.ree.es/es/datos/apidatos",
  "licencia": "Datos abiertos de Red Eléctrica, reutilización citando la fuente",
- "generado": "2026-12-27T11:09:29+00:00",
+ "generado": "2026-12-28T13:03:55+00:00",
  "nota": "",
  "datos": {
   "ultimo_dia": {
-   "fecha": "2026-12-23",
-   "gwh": 755.8
+   "fecha": "2026-12-27",
+   "gwh": 633.9
   },
   "meses": [
    {
@@ -74,17 +74,13 @@
    },
    {
     "mes": "2026-12",
-    "gwh": 17485.8,
-    "dias": 23
+    "gwh": 20052.5,
+    "dias": 27
    }
   ],
   "renovable_30d": {
-   "media_pct": 45.9,
+   "media_pct": 47.1,
    "dias": [
-    {
-     "fecha": "2026-11-27",
-     "renovable_pct": 48.2
-    },
     {
      "fecha": "2026-11-28",
      "renovable_pct": 45.7
@@ -99,43 +95,43 @@
     },
     {
      "fecha": "2026-12-01",
-     "renovable_pct": 37.2
+     "renovable_pct": 37.3
     },
     {
      "fecha": "2026-12-02",
-     "renovable_pct": 38.1
+     "renovable_pct": 38.2
     },
     {
      "fecha": "2026-12-03",
-     "renovable_pct": 33.6
+     "renovable_pct": 33.7
     },
     {
      "fecha": "2026-12-04",
-     "renovable_pct": 31.9
+     "renovable_pct": 32.0
     },
     {
      "fecha": "2026-12-05",
-     "renovable_pct": 35.7
+     "renovable_pct": 35.9
     },
     {
      "fecha": "2026-12-06",
-     "renovable_pct": 42.3
+     "renovable_pct": 42.4
     },
     {
      "fecha": "2026-12-07",
-     "renovable_pct": 39.7
+     "renovable_pct": 39.8
     },
     {
      "fecha": "2026-12-08",
-     "renovable_pct": 39.5
+     "renovable_pct": 39.9
     },
     {
      "fecha": "2026-12-09",
-     "renovable_pct": 48.6
+     "renovable_pct": 49.1
     },
     {
      "fecha": "2026-12-10",
-     "renovable_pct": 46.3
+     "renovable_pct": 46.8
     },
     {
      "fecha": "2026-12-11",
@@ -187,7 +183,23 @@
     },
     {
      "fecha": "2026-12-23",
-     "renovable_pct": 62.6
+     "renovable_pct": 60.3
+    },
+    {
+     "fecha": "2026-12-24",
+     "renovable_pct": 53.9
+    },
+    {
+     "fecha": "2026-12-25",
+     "renovable_pct": 52.3
+    },
+    {
+     "fecha": "2026-12-26",
+     "renovable_pct": 54.5
+    },
+    {
+     "fecha": "2026-12-27",
+     "renovable_pct": 60.4
     }
    ]
   },
@@ -1654,43 +1666,43 @@
    },
    {
     "fecha": "2026-12-01",
-    "mwh": 788320
+    "mwh": 792106
    },
    {
     "fecha": "2026-12-02",
-    "mwh": 797096
+    "mwh": 800636
    },
    {
     "fecha": "2026-12-03",
-    "mwh": 798453
+    "mwh": 801386
    },
    {
     "fecha": "2026-12-04",
-    "mwh": 787636
+    "mwh": 790719
    },
    {
     "fecha": "2026-12-05",
-    "mwh": 700889
+    "mwh": 705411
    },
    {
     "fecha": "2026-12-06",
-    "mwh": 664846
+    "mwh": 668881
    },
    {
     "fecha": "2026-12-07",
-    "mwh": 697064
+    "mwh": 701252
    },
    {
     "fecha": "2026-12-08",
-    "mwh": 682686
+    "mwh": 688596
    },
    {
     "fecha": "2026-12-09",
-    "mwh": 793518
+    "mwh": 804740
    },
    {
     "fecha": "2026-12-10",
-    "mwh": 807215
+    "mwh": 816938
    },
    {
     "fecha": "2026-12-11",
@@ -1702,7 +1714,7 @@
    },
    {
     "fecha": "2026-12-13",
-    "mwh": 680670
+    "mwh": 680705
    },
    {
     "fecha": "2026-12-14",
@@ -1738,11 +1750,27 @@
    },
    {
     "fecha": "2026-12-22",
-    "mwh": 771858
+    "mwh": 771870
    },
    {
     "fecha": "2026-12-23",
-    "mwh": 755784
+    "mwh": 755873
+   },
+   {
+    "fecha": "2026-12-24",
+    "mwh": 675368
+   },
+   {
+    "fecha": "2026-12-25",
+    "mwh": 580830
+   },
+   {
+    "fecha": "2026-12-26",
+    "mwh": 623475
+   },
+   {
+    "fecha": "2026-12-27",
+    "mwh": 633935
    }
   ]
  }
