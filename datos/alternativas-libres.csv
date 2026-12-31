@@ -1,29 +1,29 @@
 nombre,alternativa_a,categoria,estrellas,descargas_total,descargas_mes,descargas_espana,licencia,ultimo_cambio,github,flathub,web
-Firefox,"Chrome, Edge",Navegar,,12939771,206907,137956,,,,org.mozilla.firefox,https://www.mozilla.org/es-ES/firefox/
-VLC,Reproductores de pago,3D y vídeo,21013,6412629,91686,76897,GPL-2.0,2026-12-30,videolan/vlc,org.videolan.VLC,https://www.videolan.org/vlc/index.es.html
-OBS Studio,"Streamlabs, XSplit",3D y vídeo,81977,4128811,81226,52598,GPL-2.0,2026-12-30,obsproject/obs-studio,com.obsproject.Studio,https://obsproject.com/es
-GIMP,Photoshop,Imagen,6695,4026700,51316,53100,NOASSERTION,2026-12-30,GNOME/gimp,org.gimp.GIMP,https://www.gimp.org
-LibreOffice,Microsoft Office,Oficina,4863,2997533,52907,38393,GPL-3.0,2026-12-30,LibreOffice/core,org.libreoffice.LibreOffice,https://es.libreoffice.org
-Bitwarden,"1Password, LastPass",Seguridad,14571,2368656,45585,25605,NOASSERTION,2026-12-30,bitwarden/clients,com.bitwarden.desktop,https://bitwarden.com
-Kdenlive,Premiere,3D y vídeo,6447,1934525,34076,28638,GPL-3.0,2026-12-30,KDE/kdenlive,org.kde.kdenlive,https://kdenlive.org/es/
-Krita,Photoshop (pintura digital),Imagen,11105,1857835,29218,24966,GPL-3.0,2026-12-30,KDE/krita,org.kde.krita,https://krita.org/es/
-Signal,WhatsApp,Mensajería,16867,1815740,22118,9325,AGPL-3.0,2026-12-29,signalapp/Signal-Desktop,org.signal.Signal,https://signal.org/es/
-Thunderbird,Outlook,Correo,,1598772,192,15681,,,,org.mozilla.Thunderbird,https://www.thunderbird.net/es-ES/
-Inkscape,Illustrator,Imagen,4248,1536905,19335,20248,,2022-03-03,inkscape/inkscape,org.inkscape.Inkscape,https://inkscape.org/es/
-Blender,"Maya, 3ds Max",3D y vídeo,24632,1411854,25815,16698,NOASSERTION,2026-12-30,blender/blender,org.blender.Blender,https://www.blender.org
-Audacity,Adobe Audition,Audio,19510,1363465,21580,20153,NOASSERTION,2026-12-30,audacity/audacity,org.audacityteam.Audacity,https://www.audacityteam.org
-KeePassXC,"1Password, LastPass",Seguridad,30966,1293135,27415,17123,NOASSERTION,2026-12-27,keepassxreboot/keepassxc,org.keepassxc.KeePassXC,https://keepassxc.org
-LocalSend,AirDrop,Nube,107346,1281744,71693,24444,Apache-2.0,2026-12-25,localsend/localsend,org.localsend.localsend_app,https://localsend.org/es
-FreeCAD,"AutoCAD, SolidWorks",Diseño técnico,37167,1248962,29089,43454,LGPL-2.1,2026-12-30,FreeCAD/FreeCAD,org.freecad.FreeCAD,https://www.freecad.org
-darktable,Lightroom,Fotografía,13883,857420,7037,7902,GPL-3.0,2026-12-30,darktable-org/darktable,org.darktable.Darktable,https://www.darktable.org
-Shotcut,"Premiere, iMovie",3D y vídeo,16106,842887,14423,12562,GPL-3.0,2026-12-30,mltframework/shotcut,org.shotcut.Shotcut,https://shotcut.org
-Joplin,"Evernote, OneNote",Notas,57885,647484,7035,5902,NOASSERTION,2026-12-30,laurent22/joplin,net.cozic.joplin_desktop,https://joplinapp.org
-Nextcloud,"Google Drive, Dropbox",Nube,38109,518569,8367,5325,AGPL-3.0,2026-12-30,nextcloud/server,com.nextcloud.desktopclient.nextcloud,https://nextcloud.com/es/
-Element,"Slack, Teams",Mensajería,13742,489784,6337,5623,AGPL-3.0,2026-12-30,element-hq/element-web,im.riot.Riot,https://element.io
-Zotero,"Mendeley, EndNote",Notas,16350,347475,5380,4073,NOASSERTION,2026-12-30,zotero/zotero,org.zotero.Zotero,https://www.zotero.org
-digiKam,Lightroom (catálogo),Fotografía,815,279652,5065,5639,GPL-2.0,2019-12-21,KDE/digikam,org.kde.digikam,https://www.digikam.org
-RawTherapee,"Lightroom, Capture One",Fotografía,4370,180058,1918,2082,GPL-3.0,2026-11-29,RawTherapee/RawTherapee,com.rawtherapee.RawTherapee,https://rawtherapee.com
-Jitsi Meet,"Zoom, Google Meet",Mensajería,30516,,,,Apache-2.0,2026-12-30,jitsi/jitsi-meet,,https://meet.jit.si
-Syncthing,Dropbox (sincronizar),Nube,92326,,,,MPL-2.0,2026-12-29,syncthing/syncthing,,https://syncthing.net
-Ollama,ChatGPT (IA en tu ordenador),IA,191926,,,,MIT,2026-12-30,ollama/ollama,,https://ollama.com
-Open WebUI,ChatGPT (interfaz),IA,162515,,,,NOASSERTION,2026-12-30,open-webui/open-webui,,https://openwebui.com
+Firefox,"Chrome, Edge",Navegar,,12939771,200158,137956,,,,org.mozilla.firefox,https://www.mozilla.org/es-ES/firefox/
+VLC,Reproductores de pago,3D y vídeo,21026,6412629,88630,76897,GPL-2.0,2026-12-31,videolan/vlc,org.videolan.VLC,https://www.videolan.org/vlc/index.es.html
+OBS Studio,"Streamlabs, XSplit",3D y vídeo,82058,4128811,78379,52598,GPL-2.0,2026-12-30,obsproject/obs-studio,com.obsproject.Studio,https://obsproject.com/es
+GIMP,Photoshop,Imagen,6699,4026700,49482,53100,NOASSERTION,2026-12-31,GNOME/gimp,org.gimp.GIMP,https://www.gimp.org
+LibreOffice,Microsoft Office,Oficina,4871,2997533,50803,38393,GPL-3.0,2026-12-31,LibreOffice/core,org.libreoffice.LibreOffice,https://es.libreoffice.org
+Bitwarden,"1Password, LastPass",Seguridad,14582,2368656,44237,25605,NOASSERTION,2026-12-31,bitwarden/clients,com.bitwarden.desktop,https://bitwarden.com
+Kdenlive,Premiere,3D y vídeo,6455,1934525,32919,28638,GPL-3.0,2026-12-31,KDE/kdenlive,org.kde.kdenlive,https://kdenlive.org/es/
+Krita,Photoshop (pintura digital),Imagen,11114,1857835,28264,24966,GPL-3.0,2026-12-31,KDE/krita,org.kde.krita,https://krita.org/es/
+Signal,WhatsApp,Mensajería,16869,1815740,21356,9325,AGPL-3.0,2026-12-29,signalapp/Signal-Desktop,org.signal.Signal,https://signal.org/es/
+Thunderbird,Outlook,Correo,,1598772,183,15681,,,,org.mozilla.Thunderbird,https://www.thunderbird.net/es-ES/
+Inkscape,Illustrator,Imagen,4244,1536905,18698,20248,,2022-03-03,inkscape/inkscape,org.inkscape.Inkscape,https://inkscape.org/es/
+Blender,"Maya, 3ds Max",3D y vídeo,24693,1411854,25052,16698,NOASSERTION,2026-12-31,blender/blender,org.blender.Blender,https://www.blender.org
+Audacity,Adobe Audition,Audio,19523,1363465,20952,20153,NOASSERTION,2026-12-31,audacity/audacity,org.audacityteam.Audacity,https://www.audacityteam.org
+KeePassXC,"1Password, LastPass",Seguridad,31015,1293135,26560,17123,NOASSERTION,2026-12-27,keepassxreboot/keepassxc,org.keepassxc.KeePassXC,https://keepassxc.org
+LocalSend,AirDrop,Nube,107543,1281744,68237,24444,Apache-2.0,2026-12-25,localsend/localsend,org.localsend.localsend_app,https://localsend.org/es
+FreeCAD,"AutoCAD, SolidWorks",Diseño técnico,37207,1248962,28209,43454,LGPL-2.1,2026-12-31,FreeCAD/FreeCAD,org.freecad.FreeCAD,https://www.freecad.org
+darktable,Lightroom,Fotografía,13897,857420,6835,7902,GPL-3.0,2026-12-31,darktable-org/darktable,org.darktable.Darktable,https://www.darktable.org
+Shotcut,"Premiere, iMovie",3D y vídeo,16120,842887,14001,12562,GPL-3.0,2026-12-31,mltframework/shotcut,org.shotcut.Shotcut,https://shotcut.org
+Joplin,"Evernote, OneNote",Notas,57902,647484,6786,5902,NOASSERTION,2026-12-31,laurent22/joplin,net.cozic.joplin_desktop,https://joplinapp.org
+Nextcloud,"Google Drive, Dropbox",Nube,38119,518569,8041,5325,AGPL-3.0,2026-12-31,nextcloud/server,com.nextcloud.desktopclient.nextcloud,https://nextcloud.com/es/
+Element,"Slack, Teams",Mensajería,13742,489784,6083,5623,AGPL-3.0,2026-12-30,element-hq/element-web,im.riot.Riot,https://element.io
+Zotero,"Mendeley, EndNote",Notas,16359,347475,5111,4073,NOASSERTION,2026-12-30,zotero/zotero,org.zotero.Zotero,https://www.zotero.org
+digiKam,Lightroom (catálogo),Fotografía,815,279652,4916,5639,GPL-2.0,2019-12-21,KDE/digikam,org.kde.digikam,https://www.digikam.org
+RawTherapee,"Lightroom, Capture One",Fotografía,4372,180058,1847,2082,GPL-3.0,2026-11-29,RawTherapee/RawTherapee,com.rawtherapee.RawTherapee,https://rawtherapee.com
+Jitsi Meet,"Zoom, Google Meet",Mensajería,30523,,,,Apache-2.0,2026-12-31,jitsi/jitsi-meet,,https://meet.jit.si
+Syncthing,Dropbox (sincronizar),Nube,92381,,,,MPL-2.0,2026-12-29,syncthing/syncthing,,https://syncthing.net
+Ollama,ChatGPT (IA en tu ordenador),IA,192026,,,,MIT,2026-12-31,ollama/ollama,,https://ollama.com
+Open WebUI,ChatGPT (interfaz),IA,162589,,,,NOASSERTION,2026-12-30,open-webui/open-webui,,https://openwebui.com
