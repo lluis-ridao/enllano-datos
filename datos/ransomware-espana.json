@@ -4,26 +4,10 @@
  "fuente": "Ransomware.live",
  "url_fuente": "https://www.ransomware.live",
  "licencia": "Recuentos de enllano a partir de Ransomware.live (uso no comercial, con atribución)",
- "generado": "2026-12-31T12:17:32+00:00",
+ "generado": "2027-01-01T12:47:00+00:00",
  "nota": "Son afirmaciones publicadas por bandas criminales en sus webs de filtraciones, no ataques confirmados.",
  "datos": {
   "meses": [
-   {
-    "mes": "2025-01",
-    "total": 13,
-    "sectores": {
-     "Tecnología": 3,
-     "Retail & E-Commerce": 2,
-     "Sanidad": 1,
-     "Transportation": 1,
-     "Other": 1,
-     "Energy & Utilities": 1,
-     "Professional Services": 1,
-     "Servicios financieros": 1,
-     "Industria": 1,
-     "Sin clasificar": 1
-    }
-   },
    {
     "mes": "2025-02",
     "total": 10,
@@ -341,24 +325,31 @@
      "Sin clasificar": 1,
      "Retail & E-Commerce": 1
     }
+   },
+   {
+    "mes": "2027-01",
+    "total": 1,
+    "sectores": {
+     "Energy & Utilities": 1
+    }
    }
   ],
   "sectores_total": {
-   "Industria": 70,
-   "Professional Services": 65,
-   "Tecnología": 45,
+   "Industria": 69,
+   "Professional Services": 64,
+   "Tecnología": 42,
    "Agricultura y alimentación": 32,
    "Hospitality": 32,
-   "Retail & E-Commerce": 29,
-   "Sanidad": 23,
-   "Transportation": 22,
-   "Other": 17,
-   "Sin clasificar": 14,
+   "Retail & E-Commerce": 27,
+   "Sanidad": 22,
+   "Transportation": 21,
+   "Other": 16,
    "Government & Defense": 13,
+   "Sin clasificar": 13,
    "Educación": 12,
-   "Servicios financieros": 11,
-   "Energy & Utilities": 10
+   "Energy & Utilities": 10,
+   "Servicios financieros": 10
   },
-  "total": 395
+  "total": 383
  }
 }
